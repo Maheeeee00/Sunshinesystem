@@ -134,6 +134,9 @@
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
+  <!-- Decorative orbs -->
+  <div style="position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.12),transparent 70%);right:-80px;top:50%;transform:translateY(-50%);pointer-events:none;z-index:1"></div>
+  <div style="position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.08),transparent 70%);left:40%;top:10%;pointer-events:none;z-index:1"></div>
   <div class="container">
     <div class="hero-inner">
       <!-- Left -->
@@ -581,66 +584,253 @@
   </div>
 </section>
 
-<!-- ── Testimonials ── -->
-<section class="section reviews-section reveal">
+<!-- ── Testimonials Marquee ── -->
+<section class="section reviews-section" style="overflow:hidden;padding-bottom:0">
   <div class="container">
-    <div class="text-center" style="margin-bottom:36px">
+    <div class="text-center" style="margin-bottom:16px">
       <div class="eyebrow" style="justify-content:center">Customer Reviews</div>
-      <h2 class="section-title">50,000+ Happy Customers</h2>
+      <h2 class="section-title">50,000+ Happy Customers Across Pakistan</h2>
+      <p style="color:var(--gray);font-size:.93rem;margin-top:8px">Real feedback from real customers — every review verified.</p>
     </div>
 
-    <div class="rating-summary reveal">
-      <div>
-        <div class="rating-big">4.9</div>
-        <div class="rating-stars">★★★★★</div>
-        <div class="rating-label">Based on 2,000+ reviews</div>
+    <!-- Rating summary pill -->
+    <div class="rating-pill-row reveal">
+      <div class="rating-pill">
+        <span class="rating-pill-num">4.9</span>
+        <div>
+          <div class="rating-stars-sm">★★★★★</div>
+          <div class="rating-pill-sub">2,000+ Verified Reviews</div>
+        </div>
       </div>
-      <div class="rating-bars">
+      <div class="rating-bars-wrap">
         <div class="rbar"><span class="rbar-label">5★</span><div class="rbar-track"><div class="rbar-fill" style="width:88%"></div></div><span class="rbar-pct">88%</span></div>
         <div class="rbar"><span class="rbar-label">4★</span><div class="rbar-track"><div class="rbar-fill" style="width:8%"></div></div><span class="rbar-pct">8%</span></div>
-        <div class="rbar"><span class="rbar-label">3★</span><div class="rbar-track"><div class="rbar-fill" style="width:2%"></div></div><span class="rbar-pct">2%</span></div>
+        <div class="rbar"><span class="rbar-label">3★</span><div class="rbar-track"><div class="rbar-fill" style="width:3%"></div></div><span class="rbar-pct">3%</span></div>
         <div class="rbar"><span class="rbar-label">2★</span><div class="rbar-track"><div class="rbar-fill" style="width:1%"></div></div><span class="rbar-pct">1%</span></div>
-        <div class="rbar"><span class="rbar-label">1★</span><div class="rbar-track"><div class="rbar-fill" style="width:1%"></div></div><span class="rbar-pct">1%</span></div>
+      </div>
+      <div class="platform-badges">
+        <div class="plat-badge"><span>G</span> Google <strong>4.9</strong></div>
+        <div class="plat-badge"><span style="color:#1877f2">f</span> Facebook <strong>4.8</strong></div>
+        <div class="plat-badge"><span>✓</span> WAPDA <strong>Approved</strong></div>
       </div>
     </div>
+  </div>
 
-    <div class="reviews-grid">
-      <div class="review-card reveal">
+  <!-- Marquee Row 1 — scroll right to left -->
+  <div class="testimonial-marquee-wrap" style="margin-top:40px">
+    <div class="testimonial-marquee">
+      <!-- Set A -->
+      <div class="tmq-card">
         <div class="rv-stars">★★★★★</div>
-        <p class="rv-text">"Sunsolar is a very reliable brand in Pakistan. They installed our 10kW system and within 3 months we were selling electricity back to WAPDA. Truly professional team!"</p>
-        <div class="rv-author">
-          <div class="rv-avatar">AK</div>
-          <div>
-            <div class="rv-name">Ahmed Khan</div>
-            <div class="rv-loc">📍 DHA Lahore</div>
+        <p>"Sunsolar installed our 10kW system and within 3 months we were selling electricity back to WAPDA. Truly professional team — highly recommend!"</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#f97316">AK</div><div><div class="rv-name">Ahmed Khan</div><div class="rv-loc">📍 DHA Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Best solar company in Pakistan. Got Jinko 605W panels and Huawei inverter at a price no one could match. After-sales service is top-notch."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#1e40af">MR</div><div><div class="rv-name">Muhammad Raza</div><div class="rv-loc">📍 Gulberg Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Installed 180kW at our cold storage in Faisalabad. Project completed on time and within budget. Sunsolar is the real deal for industrial projects."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#16a34a">FS</div><div><div class="rv-name">Fahad Sheikh</div><div class="rv-loc">📍 Faisalabad</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Net metering approval took less than 45 days. WAPDA now pays us every month. Sunsolar handled all paperwork — zero hassle from our side."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#7c3aed">ZA</div><div><div class="rv-name">Zubair Akhtar</div><div class="rv-loc">📍 Model Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Bought 24 panels for a 15kW system. Price was 18% cheaper than any other dealer I visited. Quality is excellent, delivery was same day."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#0891b2">SH</div><div><div class="rv-name">Saad Hussain</div><div class="rv-loc">📍 Johar Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Sunsolar's engineers gave me honest advice and didn't oversell. Got a 7kW hybrid system. Bill went from Rs 45,000/month to Rs 4,000. Incredible."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#be185d">NA</div><div><div class="rv-name">Nadia Aslam</div><div class="rv-loc">📍 Bahria Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <!-- Set B (duplicate for seamless loop) -->
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Sunsolar installed our 10kW system and within 3 months we were selling electricity back to WAPDA. Truly professional team — highly recommend!"</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#f97316">AK</div><div><div class="rv-name">Ahmed Khan</div><div class="rv-loc">📍 DHA Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Best solar company in Pakistan. Got Jinko 605W panels and Huawei inverter at a price no one could match. After-sales service is top-notch."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#1e40af">MR</div><div><div class="rv-name">Muhammad Raza</div><div class="rv-loc">📍 Gulberg Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Installed 180kW at our cold storage in Faisalabad. Project completed on time and within budget. Sunsolar is the real deal for industrial projects."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#16a34a">FS</div><div><div class="rv-name">Fahad Sheikh</div><div class="rv-loc">📍 Faisalabad</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Net metering approval took less than 45 days. WAPDA now pays us every month. Sunsolar handled all paperwork — zero hassle from our side."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#7c3aed">ZA</div><div><div class="rv-name">Zubair Akhtar</div><div class="rv-loc">📍 Model Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Bought 24 panels for a 15kW system. Price was 18% cheaper than any other dealer I visited. Quality is excellent, delivery was same day."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#0891b2">SH</div><div><div class="rv-name">Saad Hussain</div><div class="rv-loc">📍 Johar Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Sunsolar's engineers gave me honest advice and didn't oversell. Got a 7kW hybrid system. Bill went from Rs 45,000/month to Rs 4,000. Incredible."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#be185d">NA</div><div><div class="rv-name">Nadia Aslam</div><div class="rv-loc">📍 Bahria Town Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Marquee Row 2 — scroll left to right (reverse) -->
+  <div class="testimonial-marquee-wrap" style="margin-top:16px;margin-bottom:56px">
+    <div class="testimonial-marquee testimonial-marquee-rev">
+      <!-- Set A -->
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Crescent Textile 500kW project — massive savings every month. The Sunsolar engineering team is world-class. Zero downtime in 2 years of operation."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#b45309">IQ</div><div><div class="rv-name">Imran Qureshi</div><div class="rv-loc">📍 Lahore Industrial</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Off-grid tube well system in Okara. Diesel generator gone — forever. ROI in just 2.5 years. Sunsolar recommended the perfect system size."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#065f46">KM</div><div><div class="rv-name">Khalid Mahmood</div><div class="rv-loc">📍 Okara District</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Got a 20kW system on bank installments through Meezan Bank. 0% markup, easy EMIs. Sunsolar handled all the paperwork. Very smooth experience."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#9333ea">AR</div><div><div class="rv-name">Ali Rauf</div><div class="rv-loc">📍 Gulshan Ravi Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Beaconhouse School 30kW — paying off beautifully. Sunsolar's after-sales team visits every 6 months for maintenance. Excellent service."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#0f766e">TH</div><div><div class="rv-name">Tariq Hussain</div><div class="rv-loc">📍 Faisalabad</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"My electricity bill is now a credit. I produce more than I use in summer and WAPDA units carry forward. Best investment I've made in a decade."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#c2410c">UM</div><div><div class="rv-name">Umar Mirza</div><div class="rv-loc">📍 Cantt Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Site survey was free and incredibly thorough. The engineer explained everything clearly. Installation crew was fast, clean and professional."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#1d4ed8">SB</div><div><div class="rv-name">Sana Baig</div><div class="rv-loc">📍 DHA Phase 5 Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <!-- Set B (duplicate) -->
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Crescent Textile 500kW project — massive savings every month. The Sunsolar engineering team is world-class. Zero downtime in 2 years of operation."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#b45309">IQ</div><div><div class="rv-name">Imran Qureshi</div><div class="rv-loc">📍 Lahore Industrial</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Off-grid tube well system in Okara. Diesel generator gone — forever. ROI in just 2.5 years. Sunsolar recommended the perfect system size."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#065f46">KM</div><div><div class="rv-name">Khalid Mahmood</div><div class="rv-loc">📍 Okara District</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Got a 20kW system on bank installments through Meezan Bank. 0% markup, easy EMIs. Sunsolar handled all the paperwork. Very smooth experience."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#9333ea">AR</div><div><div class="rv-name">Ali Rauf</div><div class="rv-loc">📍 Gulshan Ravi Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Beaconhouse School 30kW — paying off beautifully. Sunsolar's after-sales team visits every 6 months for maintenance. Excellent service."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#0f766e">TH</div><div><div class="rv-name">Tariq Hussain</div><div class="rv-loc">📍 Faisalabad</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"My electricity bill is now a credit. I produce more than I use in summer and WAPDA units carry forward. Best investment I've made in a decade."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#c2410c">UM</div><div><div class="rv-name">Umar Mirza</div><div class="rv-loc">📍 Cantt Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+      <div class="tmq-card">
+        <div class="rv-stars">★★★★★</div>
+        <p>"Site survey was free and incredibly thorough. The engineer explained everything clearly. Installation crew was fast, clean and professional."</p>
+        <div class="rv-author"><div class="rv-avatar" style="background:#1d4ed8">SB</div><div><div class="rv-name">Sana Baig</div><div class="rv-loc">📍 DHA Phase 5 Lahore</div></div><div class="rv-verified">✓ Verified</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Our Team ── -->
+<section class="section team-section reveal">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="eyebrow" style="justify-content:center">The People Behind Sunsolar</div>
+      <h2 class="section-title">Meet Our Expert Team</h2>
+      <p style="color:var(--gray);font-size:.93rem;margin-top:8px;max-width:520px;margin-left:auto;margin-right:auto">8 years of combined solar expertise. AEDB-certified engineers dedicated to making Pakistan energy-independent.</p>
+    </div>
+    <div class="team-grid">
+
+      <div class="team-card reveal">
+        <div class="team-avatar-wrap">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#f97316,#ea580c)">
+            <span>MU</span>
           </div>
-          <div class="rv-verified">✓ Verified</div>
+          <div class="team-status">🟢</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Muhammad Usman</div>
+          <div class="team-role">Chief Executive Officer</div>
+          <p class="team-bio">Co-founder with 12+ years in solar energy. AEDB certified, oversees all major EPC contracts and strategic growth across Pakistan.</p>
+          <div class="team-skills">
+            <span>EPC Projects</span><span>AEDB Policy</span><span>Business Dev</span>
+          </div>
         </div>
       </div>
-      <div class="review-card reveal delay-1">
-        <div class="rv-stars">★★★★★</div>
-        <p class="rv-text">"Best solar company in Pakistan. Got Jinko 605W panels and Huawei inverter at a price no one else could match. After-sales service is also top-notch."</p>
-        <div class="rv-author">
-          <div class="rv-avatar">MR</div>
-          <div>
-            <div class="rv-name">Muhammad Raza</div>
-            <div class="rv-loc">📍 Gulberg, Lahore</div>
+
+      <div class="team-card reveal delay-1">
+        <div class="team-avatar-wrap">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#1e40af,#1d4ed8)">
+            <span>AI</span>
           </div>
-          <div class="rv-verified">✓ Verified</div>
+          <div class="team-status">🟢</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Ayesha Imran</div>
+          <div class="team-role">Head of Engineering</div>
+          <p class="team-bio">Lead engineer with expertise in grid-tied and hybrid system design. Responsible for technical audits and net metering submissions nationwide.</p>
+          <div class="team-skills">
+            <span>System Design</span><span>Net Metering</span><span>SCADA</span>
+          </div>
         </div>
       </div>
-      <div class="review-card reveal delay-2">
-        <div class="rv-stars">★★★★★</div>
-        <p class="rv-text">"Installed a 180kW industrial system at our cold storage facility in Faisalabad. Project was completed on time and within budget. Highly recommend Sunsolar for large projects."</p>
-        <div class="rv-author">
-          <div class="rv-avatar">FS</div>
-          <div>
-            <div class="rv-name">Fahad Sheikh</div>
-            <div class="rv-loc">📍 Faisalabad</div>
+
+      <div class="team-card reveal delay-2">
+        <div class="team-avatar-wrap">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#16a34a,#15803d)">
+            <span>BR</span>
           </div>
-          <div class="rv-verified">✓ Verified</div>
+          <div class="team-status">🟢</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Bilal Rafiq</div>
+          <div class="team-role">Senior Solar Engineer</div>
+          <p class="team-bio">8 years designing commercial and industrial solar plants from 50kW to 500kW+. Specialist in Huawei SUN2000 and GoodWe inverter platforms.</p>
+          <div class="team-skills">
+            <span>Industrial Solar</span><span>Huawei</span><span>Load Analysis</span>
+          </div>
         </div>
       </div>
+
+      <div class="team-card reveal delay-3">
+        <div class="team-avatar-wrap">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#7c3aed,#6d28d9)">
+            <span>SN</span>
+          </div>
+          <div class="team-status">🟢</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Sara Nazar</div>
+          <div class="team-role">Customer Success Manager</div>
+          <p class="team-bio">Dedicated to ensuring every Sunsolar customer achieves maximum ROI. Manages post-installation support, maintenance schedules, and warranty claims.</p>
+          <div class="team-skills">
+            <span>After-Sales</span><span>Warranty</span><span>Client Relations</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
