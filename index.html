@@ -94,6 +94,10 @@
         <button class="icon-btn" aria-label="Search">🔍</button>
         <a href="https://wa.me/923111666677" class="icon-btn" aria-label="WhatsApp" target="_blank">💬</a>
         <a href="contact.html" class="btn btn-primary btn-sm">Get Free Quote</a>
+        <button class="cart-btn" aria-label="Cart">
+          🛒
+          <span class="cart-count"></span>
+        </button>
         <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -367,9 +371,12 @@
           </div>
           <div class="prod-price">Rs 28,420 <span class="prod-price-old">Rs 32,000</span></div>
           <div class="prod-actions">
-            <a href="contact.html" class="prod-btn-quote">Get Quote</a>
-            <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Jinko%20Tiger%20Neo%20605W" class="prod-btn-whatsapp" target="_blank">💬</a>
-          </div>
+              <button class="atc-btn"><span class="atc-icon">🛒</span> Add to Cart</button>
+              <div class="prod-actions-row">
+                <a href="contact.html" class="prod-btn-quote">Get Quote</a>
+                <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Jinko%20Tiger%20Neo%20605W" class="prod-btn-whatsapp" target="_blank">💬</a>
+              </div>
+            </div>
         </div>
       </div>
 
@@ -394,9 +401,12 @@
           </div>
           <div class="prod-price">Rs 27,850</div>
           <div class="prod-actions">
-            <a href="contact.html" class="prod-btn-quote">Get Quote</a>
-            <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20JA%20Solar%20605W" class="prod-btn-whatsapp" target="_blank">💬</a>
-          </div>
+              <button class="atc-btn"><span class="atc-icon">🛒</span> Add to Cart</button>
+              <div class="prod-actions-row">
+                <a href="contact.html" class="prod-btn-quote">Get Quote</a>
+                <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20JA%20Solar%20605W" class="prod-btn-whatsapp" target="_blank">💬</a>
+              </div>
+            </div>
         </div>
       </div>
 
@@ -420,9 +430,12 @@
           </div>
           <div class="prod-price">Rs 1,85,000</div>
           <div class="prod-actions">
-            <a href="contact.html" class="prod-btn-quote">Get Quote</a>
-            <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Huawei%2010KTL%20Inverter" class="prod-btn-whatsapp" target="_blank">💬</a>
-          </div>
+              <button class="atc-btn"><span class="atc-icon">🛒</span> Add to Cart</button>
+              <div class="prod-actions-row">
+                <a href="contact.html" class="prod-btn-quote">Get Quote</a>
+                <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Huawei%2010KTL%20Inverter" class="prod-btn-whatsapp" target="_blank">💬</a>
+              </div>
+            </div>
         </div>
       </div>
 
@@ -446,9 +459,12 @@
           </div>
           <div class="prod-price">Rs 1,42,000</div>
           <div class="prod-actions">
-            <a href="contact.html" class="prod-btn-quote">Get Quote</a>
-            <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Pylontech%20Battery" class="prod-btn-whatsapp" target="_blank">💬</a>
-          </div>
+              <button class="atc-btn"><span class="atc-icon">🛒</span> Add to Cart</button>
+              <div class="prod-actions-row">
+                <a href="contact.html" class="prod-btn-quote">Get Quote</a>
+                <a href="https://wa.me/923111666677?text=I%20want%20a%20quote%20for%20Pylontech%20Battery" class="prod-btn-whatsapp" target="_blank">💬</a>
+              </div>
+            </div>
         </div>
       </div>
 
@@ -955,6 +971,26 @@
   <a href="https://wa.me/923111666677" class="wa-btn" target="_blank" aria-label="WhatsApp">💬</a>
 </div>
 
+
+<!-- Cart Drawer -->
+<div class="cart-drawer-overlay"></div>
+<div class="cart-drawer" role="dialog" aria-label="Shopping Cart">
+  <div class="cart-drawer-head">
+    <div class="cart-drawer-title">🛒 My Cart</div>
+    <button class="cart-drawer-close" aria-label="Close">✕</button>
+  </div>
+  <div class="cart-drawer-items"></div>
+  <div class="cart-drawer-foot">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Subtotal</span>
+      <span class="cart-subtotal-price">Rs 0</span>
+    </div>
+    <button class="cart-checkout-btn">⚡ Checkout via WhatsApp</button>
+    <a class="cart-wa-btn" href="https://wa.me/923111666677" target="_blank">💬 Send Enquiry on WhatsApp</a>
+  </div>
+</div>
+
 <script src="js/shop.js"></script>
+<script src="js/cart.js"></script>
 </body>
 </html>
