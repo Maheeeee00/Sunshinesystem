@@ -1105,3 +1105,286 @@ ul{list-style:none}
 
 @media(max-width:1000px){.team-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.team-grid{grid-template-columns:1fr};.tmq-card{width:300px}}
+
+/* ================================================================
+   COMPREHENSIVE MOBILE FIX — All pages, all breakpoints
+   ================================================================ */
+
+/* ── 480px: mid-small phones ── */
+@media(max-width:480px){
+  /* Container */
+  .container{padding:0 14px}
+  .section{padding:44px 0}
+  .section-sm{padding:32px 0}
+
+  /* Announcement bar — single line, no separator */
+  .announce-bar-inner{flex-wrap:nowrap;gap:8px;overflow:hidden}
+  .announce-item{font-size:.75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .announce-sep{display:none}
+
+  /* Header */
+  .logo-sub{display:none}
+  .header-actions .icon-btn:first-child{display:none}/* hide search icon */
+
+  /* Hero */
+  .hero{padding:52px 0 48px}
+  .hero-inner{gap:24px}
+  .hero-title{font-size:clamp(1.75rem,8vw,2.4rem) !important;line-height:1.15}
+  .hero-sub{font-size:.9rem}
+  .hero-actions{flex-direction:column;width:100%}
+  .hero-actions .btn{width:100%;text-align:center;padding:14px 20px}
+  .trust-bar-inner{gap:10px}
+  .trust-item{font-size:.78rem}
+
+  /* Rates ticker */
+  .rates-ticker-wrap{font-size:.78rem}
+
+  /* Stats strip */
+  .stats-inner{grid-template-columns:1fr 1fr}
+  .stat-num{font-size:2rem}
+  .stat-lbl{font-size:.72rem}
+
+  /* Category cards */
+  .categories-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .cat-card{border-radius:var(--radius-lg);padding:16px 12px}
+  .cat-icon{font-size:1.6rem}
+  .cat-name{font-size:.85rem}
+  .cat-count{font-size:.7rem}
+
+  /* Products grid — 1 col on very small phones */
+  .products-grid{grid-template-columns:1fr}
+  .prod-card{max-width:100%}
+
+  /* Services cards */
+  .svc-card{flex-direction:column;gap:14px;padding:20px}
+  .svc-icon{font-size:1.6rem}
+
+  /* Section headings */
+  .section-title{font-size:clamp(1.5rem,6vw,2rem) !important}
+  .section-sub{font-size:.88rem;margin-bottom:28px}
+
+  /* Testimonial marquee */
+  .tmq-card{width:270px;padding:18px 16px}
+  .tmq-card p{font-size:.82rem}
+  .rating-pill-row{padding:16px 14px;gap:14px}
+  .rating-pill-num{font-size:2.4rem}
+  .rating-bars-wrap{min-width:140px}
+
+  /* Team */
+  .team-grid{grid-template-columns:1fr}
+  .team-card{padding:22px 18px}
+
+  /* CTA band */
+  .cta-band-inner{padding:36px 20px}
+  .cta-band-inner h2{font-size:1.5rem}
+  .cta-band-actions{flex-direction:column;width:100%}
+  .cta-band-actions .btn{width:100%;text-align:center}
+
+  /* Newsletter */
+  .newsletter-inner{text-align:center}
+  .newsletter-form{flex-direction:column;gap:10px}
+  .newsletter-input,.newsletter-btn{width:100%}
+
+  /* Footer */
+  .footer-top{grid-template-columns:1fr;gap:24px}
+  .footer-bottom{flex-direction:column;gap:10px;text-align:center}
+  .footer-badges{justify-content:center;flex-wrap:wrap}
+
+  /* Page hero */
+  .page-hero{padding:32px 0 28px}
+  .page-hero h1{font-size:1.6rem !important}
+  .page-hero-sub{font-size:.86rem}
+
+  /* Project cards */
+  .projects-grid{grid-template-columns:1fr}
+  .proj-card{border-radius:var(--radius-lg)}
+
+  /* Reviews grid */
+  .reviews-grid{grid-template-columns:1fr}
+
+  /* Quote form */
+  .quote-form-wrap{padding:22px 16px}
+  .form-row{grid-template-columns:1fr}
+
+  /* About */
+  .about-mission-grid{gap:28px}
+  .about-mission-grid img{border-radius:var(--radius-lg)}
+
+  /* Timeline */
+  .timeline{padding-left:28px}
+
+  /* Certs */
+  .certs-grid{grid-template-columns:1fr 1fr}
+
+  /* Proj filter tabs wrap */
+  .proj-filter-tabs{gap:6px}
+  .proj-tab{font-size:.8rem;padding:7px 13px}
+
+  /* Nav menu open state */
+  .main-nav.open{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:100%;left:0;right:0;
+    background:#fff;
+    border-top:1px solid var(--gray-light);
+    padding:16px 0;
+    box-shadow:var(--shadow-lg);
+    z-index:999;
+  }
+  .main-nav.open .nav-link{
+    padding:12px 24px;
+    font-size:1rem;
+    border-bottom:1px solid var(--gray-light);
+  }
+  .main-nav.open .nav-link:last-child{border-bottom:none}
+}
+
+/* ── 380px: very small phones ── */
+@media(max-width:380px){
+  .hero-title{font-size:1.6rem !important}
+  .categories-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .cat-card{padding:12px 8px}
+  .tmq-card{width:240px}
+  .stats-inner{grid-template-columns:1fr 1fr}
+  .stat-num{font-size:1.75rem}
+  .header-inner{gap:8px}
+  .btn-sm{font-size:.78rem;padding:7px 12px}
+  .certs-grid{grid-template-columns:1fr}
+}
+
+/* ── Tablet: 768–900px ── */
+@media(max-width:900px){
+  /* Ensure nav has open state on tablets too */
+  .main-nav.open{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:100%;left:0;right:0;
+    background:#fff;
+    border-top:1px solid var(--gray-light);
+    padding:12px 0;
+    box-shadow:var(--shadow-lg);
+    z-index:999;
+  }
+  .main-nav.open .nav-link{
+    padding:11px 24px;
+    font-size:.95rem;
+    border-bottom:1px solid var(--gray-light);
+  }
+  .main-nav.open .nav-link:last-child{border-bottom:none}
+
+  /* Header must be positioned relative for absolute nav */
+  .header{position:relative}
+
+  /* Hero */
+  .hero-title{font-size:clamp(2rem,5vw,3rem)}
+  .hero{min-height:auto;padding:64px 0 56px}
+
+  /* Products — 2 col on tablet */
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+
+  /* Brands scroll */
+  .brands-scroll{touch-action:pan-x}
+
+  /* Stats on tablet */
+  .stats-inner{grid-template-columns:repeat(3,1fr)}
+
+  /* Services */
+  .services-grid{grid-template-columns:1fr;gap:16px}
+  .svc-card{flex-direction:row;align-items:flex-start;gap:16px}
+
+  /* Section title */
+  .section-title{font-size:clamp(1.75rem,4vw,2.4rem)}
+
+  /* Page hero padding */
+  .page-hero{padding:40px 0 32px}
+
+  /* Quote */
+  .quote-form-wrap{padding:28px 24px}
+}
+
+/* ── 640px general cleanups ── */
+@media(max-width:640px){
+  /* Products — still 2 col until 480px */
+  .products-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .prod-img{height:160px}
+
+  /* Stats */
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  /* 5th stat spans full width if odd */
+  .stat-block:nth-child(5){grid-column:1 / -1}
+
+  /* Marquee on mobile */
+  .testimonial-marquee-wrap{
+    -webkit-mask:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%);
+    mask:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%);
+  }
+  .tmq-card{width:300px}
+
+  /* Rating pill row */
+  .rating-pill-row{flex-direction:column;align-items:flex-start;gap:16px;padding:18px 16px}
+  .rating-pill{width:100%;justify-content:flex-start}
+  .rating-bars-wrap{width:100%}
+  .platform-badges{flex-direction:row;flex-wrap:wrap}
+
+  /* Team */
+  .team-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .team-card{padding:20px 14px}
+  .team-avatar{width:68px;height:68px}
+  .team-name{font-size:.95rem}
+  .team-bio{font-size:.78rem}
+
+  /* About mission image */
+  .about-mission-grid img{max-height:260px;object-fit:cover;width:100%}
+
+  /* Newsletter */
+  .newsletter-title{font-size:1.4rem}
+
+  /* Footer cleanup */
+  .footer-top h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:12px}
+  .footer-top{gap:20px}
+
+  /* Header btn text */
+  .header-actions .btn-primary span{display:none}
+
+  /* WhatsApp float */
+  .wa-float{bottom:16px;right:16px}
+  .wa-btn{width:48px;height:48px;font-size:1.3rem}
+}
+
+/* ── Smooth mobile nav transition ── */
+.main-nav{
+  transition:opacity var(--transition),transform var(--transition);
+}
+@media(max-width:900px){
+  .main-nav:not(.open){
+    pointer-events:none;
+    opacity:0;
+    transform:translateY(-8px);
+  }
+  .main-nav.open{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* ── Touch scrolling for brand strip ── */
+.brands-scroll{
+  -webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
+}
+.brand-tile{scroll-snap-align:start}
+
+/* ── Fix image overflow ── */
+.about-mission-grid img,
+.proj-img img,
+.prod-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* ── Prevent horizontal scroll globally ── */
+html,body{max-width:100vw;overflow-x:hidden}
+
