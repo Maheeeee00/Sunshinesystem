@@ -1,10 +1,22 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    { "source": "/services", "destination": "/services.html" },
-    { "source": "/pricing",  "destination": "/pricing.html"  },
-    { "source": "/about",    "destination": "/about.html"    },
-    { "source": "/contact",  "destination": "/contact.html"  }
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ],
+  "routes": [
+    { "src": "/panels", "dest": "/panels.html" },
+    { "src": "/inverters", "dest": "/inverters.html" },
+    { "src": "/batteries", "dest": "/batteries.html" },
+    { "src": "/contact", "dest": "/contact.html" },
+    { "src": "/projects", "dest": "/projects.html" },
+    { "src": "/about", "dest": "/about.html" },
+    { "src": "/", "dest": "/index.html" }
   ]
 }
