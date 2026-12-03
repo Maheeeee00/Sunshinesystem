@@ -167,8 +167,27 @@ ul{list-style:none}
 .rate-price{color:#60d4fa;font-weight:800;font-size:.8rem}
 .rates-sep{color:rgba(255,255,255,.2)}
 
+/* ── PROMO BANNER ── */
+.promo-banner{background:linear-gradient(135deg,var(--navy3),var(--navy));border-bottom:3px solid var(--orange);position:relative;overflow:hidden}
+.promo-banner::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,101,0,.06),transparent);animation:shimmer 4s ease-in-out infinite}
+.promo-banner-inner{display:flex;align-items:center;flex-wrap:wrap;position:relative;z-index:1}
+.promo-item{display:flex;align-items:center;gap:14px;padding:20px 32px;flex:1;min-width:260px;transition:background .2s}
+.promo-item:hover{background:rgba(255,255,255,.04)}
+.promo-item-icon{font-size:1.6rem;flex-shrink:0;animation:float 3s ease-in-out infinite}
+.promo-item:nth-child(3) .promo-item-icon{animation-delay:.6s}
+.promo-item:nth-child(5) .promo-item-icon{animation-delay:1.2s}
+.promo-item > div{flex:1}
+.promo-item strong{display:block;font-size:.88rem;font-weight:800;color:#fff;font-family:var(--font-h)}
+.promo-item span{display:block;font-size:.72rem;color:rgba(255,255,255,.45);margin-top:2px}
+.promo-cta{background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;padding:8px 16px;border-radius:var(--r-f);font-size:.75rem;font-weight:800;white-space:nowrap;transition:all .25s var(--spring);flex-shrink:0}
+.promo-cta:hover{transform:scale(1.05);box-shadow:var(--sh-or)}
+.promo-divider{width:1px;height:60px;background:rgba(255,255,255,.1);flex-shrink:0}
+
 /* ── HERO ── */
-.hero{background:linear-gradient(145deg,#07101f 0%,var(--navy) 50%,var(--navy3) 100%);position:relative;overflow:hidden;padding:100px 0 90px;min-height:88vh;display:flex;align-items:center}
+.hero-bg-img{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&auto=format&q=70');background-size:cover;background-position:center;background-repeat:no-repeat;opacity:.35}
+.hero-wave{position:absolute;bottom:0;left:0;right:0;line-height:0;z-index:3}
+.hero-wave svg{display:block;width:100%;height:56px}
+.hero{background:linear-gradient(145deg,#07101f 0%,var(--navy) 50%,var(--navy3) 100%);position:relative;overflow:hidden;padding:100px 0 110px;min-height:88vh;display:flex;align-items:center}
 .hero-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:52px 52px;pointer-events:none}
 .hero-overlay{position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 85% 50%,rgba(255,101,0,.2) 0%,transparent 55%),radial-gradient(ellipse 40% 60% at 15% 70%,rgba(12,36,97,.5) 0%,transparent 55%);pointer-events:none}
 .hero-particles{position:absolute;inset:0;pointer-events:none}
@@ -486,6 +505,11 @@ ul{list-style:none}
   .newsletter-inner{flex-direction:column;gap:24px}
   .team-grid{grid-template-columns:repeat(2,1fr)}
   .projects-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .promo-banner-inner{flex-direction:column}
+  .promo-divider{width:100%;height:1px}
+  .promo-item{padding:16px 20px;min-width:100%}
 }
 @media(max-width:640px){
   .container{padding:0 16px}
