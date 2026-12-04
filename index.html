@@ -134,88 +134,110 @@
   </div>
 </div>
 
-<!-- ── HERO BANNER ── -->
-<section class="hero">
-  <!-- Background image -->
-  <div class="hero-bg-img"></div>
-  <div class="hero-bg"></div>
-  <div class="hero-particles"></div>
-  <div class="hero-overlay"></div>
+<!-- ── HERO SLIDER ── -->
+<section class="hero-slider" id="heroSlider">
 
-  <div class="container" style="position:relative;z-index:2;width:100%">
-    <div class="hero-inner">
-      <!-- Left -->
-      <div class="hero-left">
-        <div class="hero-badge">
-          <span></span>
-          AEDB Certified · Pakistan's #1 Solar Store
-        </div>
+  <!-- SLIDE 1 — Solar Panels -->
+  <div class="hslide active" style="--slide-bg:url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&auto=format&q=70')">
+    <div class="hslide-overlay"></div>
+    <div class="hslide-particles"></div>
+    <div class="container hslide-inner">
+      <div class="hslide-content">
+        <div class="hero-badge"><span></span>AEDB Certified · Pakistan's #1 Solar Store</div>
         <h1>Power Your Home<br>With <em>Clean Solar</em><br>Energy</h1>
-        <p class="hero-sub">Premium solar panels, inverters &amp; batteries at factory prices. 50,000+ customers across Pakistan since 2017. Free site survey — no obligation.</p>
+        <p class="hero-sub">Premium solar panels at factory prices. 50,000+ customers across Pakistan since 2017. Free site survey — no obligation.</p>
         <div class="hero-actions">
           <a href="contact.html" class="btn btn-primary btn-lg">🌞 Get Free Survey</a>
-          <a href="panels.html" class="btn btn-outline-white btn-lg">Shop Products →</a>
+          <a href="panels.html" class="btn btn-outline-white btn-lg">Shop Panels →</a>
         </div>
         <div class="hero-stats">
-          <div class="hstat">
-            <div class="hstat-num" data-count="50000" data-suffix="+">0</div>
-            <div class="hstat-lbl">Happy Customers</div>
-          </div>
-          <div class="hstat">
-            <div class="hstat-num" data-count="380" data-suffix="MW">0</div>
-            <div class="hstat-lbl">Annual Production</div>
-          </div>
-          <div class="hstat">
-            <div class="hstat-num" data-count="8" data-suffix=" Yrs">0</div>
-            <div class="hstat-lbl">Experience</div>
-          </div>
-          <div class="hstat">
-            <div class="hstat-num" data-count="30" data-suffix=" Yr">0</div>
-            <div class="hstat-lbl">Panel Warranty</div>
-          </div>
+          <div class="hstat"><div class="hstat-num" data-count="50000" data-suffix="+">50000+</div><div class="hstat-lbl">Happy Customers</div></div>
+          <div class="hstat"><div class="hstat-num" data-count="380" data-suffix="MW">380MW</div><div class="hstat-lbl">Annual Production</div></div>
+          <div class="hstat"><div class="hstat-num" data-count="8" data-suffix=" Yrs">8 Yrs</div><div class="hstat-lbl">Experience</div></div>
+          <div class="hstat"><div class="hstat-num" data-count="30" data-suffix=" Yr">30 Yr</div><div class="hstat-lbl">Panel Warranty</div></div>
         </div>
       </div>
-
-      <!-- Right — floating product cards -->
-      <div class="hero-right">
-        <div class="hero-cards">
-          <a href="panels.html#jinko" class="hero-prod-card">
-            <div class="hpc-img">
-              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=120&h=120&fit=crop&q=80" alt="Solar Panel" onerror="this.style.display='none'">
-            </div>
-            <div>
-              <div class="hpc-brand">Jinko Solar</div>
-              <div class="hpc-name">Tiger Neo 605W Bifacial</div>
-              <div class="hpc-price">Rs 28,420 <span>/ panel</span></div>
-            </div>
-            <div class="hpc-cta">Quote →</div>
-          </a>
-
-          <a href="inverters.html#huawei" class="hero-prod-card">
-            <div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">⚡</div>
-            <div>
-              <div class="hpc-brand">Huawei</div>
-              <div class="hpc-name">SUN2000 10KTL Hybrid</div>
-              <div class="hpc-price">Rs 1,85,000 <span>/ unit</span></div>
-            </div>
-            <div class="hpc-cta">Quote →</div>
-          </a>
-
-          <a href="batteries.html#pylontech" class="hero-prod-card">
-            <div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🔋</div>
-            <div>
-              <div class="hpc-brand">Pylontech</div>
-              <div class="hpc-name">US3000C 3.5kWh LiFePO4</div>
-              <div class="hpc-price">Rs 1,42,000 <span>/ unit</span></div>
-            </div>
-            <div class="hpc-cta">Quote →</div>
-          </a>
+      <div class="hslide-visual">
+        <div class="hslide-card-stack">
+          <a href="panels.html#jinko" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">☀️</div><div><div class="hpc-brand">Jinko Solar</div><div class="hpc-name">Tiger Neo 605W Bifacial</div><div class="hpc-price">Rs 28,420 <span>/ panel</span></div></div><div class="hpc-cta">Quote →</div></a>
+          <a href="panels.html#ja" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🌞</div><div><div class="hpc-brand">JA Solar</div><div class="hpc-name">DeepBlue 4.0 605W PERC</div><div class="hpc-price">Rs 27,850 <span>/ panel</span></div></div><div class="hpc-cta">Quote →</div></a>
+          <div class="hslide-badge-pill">🏆 Best Seller — Jinko 605W</div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Hero bottom wave -->
+  <!-- SLIDE 2 — Inverters & Hybrid Systems -->
+  <div class="hslide" style="--slide-bg:url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1600&auto=format&q=70')">
+    <div class="hslide-overlay" style="background:linear-gradient(145deg,rgba(7,24,64,.92) 0%,rgba(12,36,97,.75) 50%,rgba(255,101,0,.25) 100%)"></div>
+    <div class="hslide-particles"></div>
+    <div class="container hslide-inner">
+      <div class="hslide-content">
+        <div class="hero-badge"><span></span>Hybrid · Grid-Tied · Off-Grid Systems</div>
+        <h1>Smart Inverters<br>For <em>Uninterrupted</em><br>Power Supply</h1>
+        <p class="hero-sub">Huawei, Growatt, GoodWe & Sungrow inverters — hybrid systems that run your home even when WAPDA is off. Net metering support included.</p>
+        <div class="hero-actions">
+          <a href="inverters.html" class="btn btn-primary btn-lg">⚡ Shop Inverters</a>
+          <a href="contact.html" class="btn btn-outline-white btn-lg">Get Quote →</a>
+        </div>
+        <div class="hslide-features">
+          <div class="hslide-feat"><span>✓</span> Works during load shedding</div>
+          <div class="hslide-feat"><span>✓</span> WAPDA net metering ready</div>
+          <div class="hslide-feat"><span>✓</span> App monitoring via WiFi</div>
+          <div class="hslide-feat"><span>✓</span> 10-year manufacturer warranty</div>
+        </div>
+      </div>
+      <div class="hslide-visual">
+        <div class="hslide-card-stack">
+          <a href="inverters.html#huawei" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🤖</div><div><div class="hpc-brand">Huawei</div><div class="hpc-name">SUN2000 10KTL Hybrid</div><div class="hpc-price">Rs 1,85,000 <span>/ unit</span></div></div><div class="hpc-cta">Quote →</div></a>
+          <a href="inverters.html#growatt" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🌱</div><div><div class="hpc-brand">Growatt</div><div class="hpc-name">SPH6000 Hybrid Inverter</div><div class="hpc-price">Rs 1,12,000 <span>/ unit</span></div></div><div class="hpc-cta">Quote →</div></a>
+          <div class="hslide-badge-pill">⚡ No Load Shedding — Ever</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3 — Complete Systems / Packages -->
+  <div class="hslide" style="--slide-bg:url('https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=1600&auto=format&q=70')">
+    <div class="hslide-overlay" style="background:linear-gradient(145deg,rgba(7,24,64,.9) 0%,rgba(50,20,5,.7) 50%,rgba(255,101,0,.3) 100%)"></div>
+    <div class="hslide-particles"></div>
+    <div class="container hslide-inner">
+      <div class="hslide-content">
+        <div class="hero-badge"><span></span>Year-End Sale — Save Up to 25% 🔥</div>
+        <h1>Complete Solar<br>Packages From<br><em>Rs 3,50,000</em></h1>
+        <p class="hero-sub">Turn-key solar systems — panels, inverter, batteries, installation, net metering & 5-year after-sales. One price, zero hassle. Lifetime support guaranteed.</p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">🏠 Get System Quote</a>
+          <a href="pricing.html" class="btn btn-outline-white btn-lg">View Packages →</a>
+        </div>
+        <div class="hslide-packages">
+          <div class="hslide-pkg"><strong>5kW</strong><span>Rs 5.5 Lac</span></div>
+          <div class="hslide-pkg"><strong>10kW</strong><span>Rs 10 Lac</span></div>
+          <div class="hslide-pkg"><strong>20kW</strong><span>Rs 18 Lac</span></div>
+          <div class="hslide-pkg hslide-pkg-custom"><strong>Custom</strong><span>Get Quote</span></div>
+        </div>
+      </div>
+      <div class="hslide-visual">
+        <div class="hslide-card-stack">
+          <a href="pricing.html" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🏠</div><div><div class="hpc-brand">Residential</div><div class="hpc-name">5kW Complete System</div><div class="hpc-price">Rs 5,50,000 <span>all-in</span></div></div><div class="hpc-cta">Details →</div></a>
+          <a href="pricing.html" class="hero-prod-card"><div class="hpc-img" style="font-size:1.8rem;display:flex;align-items:center;justify-content:center">🏭</div><div><div class="hpc-brand">Commercial</div><div class="hpc-name">20kW Complete System</div><div class="hpc-price">Rs 18,00,000 <span>all-in</span></div></div><div class="hpc-cta">Details →</div></a>
+          <div class="hslide-badge-pill">🏦 0% Markup Installments Available</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <button class="hslider-prev" aria-label="Previous slide">‹</button>
+  <button class="hslider-next" aria-label="Next slide">›</button>
+  <div class="hslider-dots">
+    <button class="hslider-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="hslider-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="hslider-dot" data-slide="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="hslider-progress"><div class="hslider-progress-bar"></div></div>
+
+  <!-- Bottom wave -->
   <div class="hero-wave">
     <svg viewBox="0 0 1440 56" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
       <path d="M0 56L60 48C120 40 240 24 360 20C480 16 600 24 720 28C840 32 960 32 1080 28C1200 24 1320 16 1380 12L1440 8V56H0Z" fill="white"/>
@@ -290,7 +312,7 @@
 </div>
 
 <!-- ── Shop by Category ── -->
-<section class="section reveal">
+<section class="section categories-section reveal">
   <div class="container">
     <div>
       <div class="eyebrow">Shop by Category</div>
@@ -377,7 +399,7 @@
 </div>
 
 <!-- ── Featured Products ── -->
-<section class="section" style="background:var(--bg)">
+<section class="section products-section">
   <div class="container">
     <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:0">
       <div>
@@ -512,6 +534,7 @@
 
 <!-- ── Stats Strip ── -->
 <div class="stats-strip">
+  <div class="stats-strip-bg-grid"></div>
   <div class="container">
     <div class="stats-inner">
       <div class="stat-block reveal">
@@ -539,7 +562,7 @@
 </div>
 
 <!-- ── Services ── -->
-<section class="section reveal">
+<section class="section services-section reveal">
   <div class="container">
     <div class="eyebrow">What We Offer</div>
     <h2 class="section-title">Complete Solar Solutions</h2>
@@ -582,7 +605,7 @@
 </section>
 
 <!-- ── Latest Projects ── -->
-<section class="section" style="background:var(--bg)">
+<section class="section projects-section">
   <div class="container">
     <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:0">
       <div>

@@ -224,3 +224,86 @@
   }
 
 })();
+
+/* ── HERO SLIDER ── */
+(function(){
+  const slider = document.getElementById('heroSlider');
+  if (!slider) return;
+
+  const slides    = slider.querySelectorAll('.hslide');
+  const dots      = slider.querySelectorAll('.hslider-dot');
+  const prevBtn   = slider.querySelector('.hslider-prev');
+  const nextBtn   = slider.querySelector('.hslider-next');
+  const progBar   = slider.querySelector('.hslider-progress-bar');
+
+  let current = 0;
+  let timer   = null;
+  let paused  = false;
+  const DELAY = 5000;
+
+  function goTo(idx, dir) {
+    const prev = current;
+    current = (idx + slides.length) % slides.length;
+
+    slides[prev].classList.remove('active');
+    slides[prev].classList.add('exit');
+    setTimeout(() => slides[prev].classList.remove('exit'), 800);
+
+    slides[current].classList.add('active');
+
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+
+    // reset & restart progress bar
+    if (progBar) {
+      progBar.classList.remove('animating');
+      progBar.style.width = '0%';
+      void progBar.offsetWidth; // reflow
+      if (!paused) {
+        progBar.classList.add('animating');
+      }
+    }
+  }
+
+  function next() { goTo(current + 1); }
+  function prev() { goTo(current - 1); }
+
+  function startTimer() {
+    clearInterval(timer);
+    timer = setInterval(next, DELAY);
+    if (progBar) {
+      progBar.classList.remove('animating');
+      progBar.style.width = '0%';
+      void progBar.offsetWidth;
+      progBar.classList.add('animating');
+    }
+  }
+
+  if (nextBtn) nextBtn.addEventListener('click', () => { next(); startTimer(); });
+  if (prevBtn) prevBtn.addEventListener('click', () => { prev(); startTimer(); });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => { goTo(i); startTimer(); });
+  });
+
+  // Pause on hover
+  slider.addEventListener('mouseenter', () => {
+    paused = true;
+    clearInterval(timer);
+    if (progBar) progBar.classList.remove('animating');
+  });
+  slider.addEventListener('mouseleave', () => {
+    paused = false;
+    startTimer();
+  });
+
+  // Touch swipe support
+  let touchStart = 0;
+  slider.addEventListener('touchstart', e => { touchStart = e.touches[0].clientX; }, { passive: true });
+  slider.addEventListener('touchend', e => {
+    const diff = touchStart - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); startTimer(); }
+  });
+
+  // Kick off
+  startTimer();
+})();
